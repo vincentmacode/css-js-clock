@@ -7,10 +7,13 @@ An analog clock that shows your local time. JavaScript sets the angle of each ha
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
+[![Live demo](https://img.shields.io/badge/demo-live-00C7B7?logo=netlify&logoColor=white)](https://working-css-js-clock.netlify.app/)
 
-[Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
+[Live demo](https://working-css-js-clock.netlify.app/) · [Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
 
-![An analog clock with black hands and a white rim over a blurred underwater background](docs/screenshot.png)
+**▶ [Try it live at working-css-js-clock.netlify.app](https://working-css-js-clock.netlify.app/)**. There's nothing to install: open the link to watch it tick.
+
+[![An analog clock with black hands and a white rim over a blurred underwater background](docs/screenshot.png)](https://working-css-js-clock.netlify.app/)
 
 ---
 
@@ -101,9 +104,11 @@ The extra `+ 90` makes up for the hands' starting rotation. The angle is applied
 
 ## Deployment
 
+The app is deployed on **Netlify** at <https://working-css-js-clock.netlify.app/>.
+
 The app is fully static, so any static host works: GitHub Pages, Netlify, Vercel or Cloudflare Pages.
 
-**GitHub Pages:**
+**To host your own copy on GitHub Pages:**
 
 1. Open the repository's **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
